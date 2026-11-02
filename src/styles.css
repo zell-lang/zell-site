@@ -201,7 +201,7 @@ table.cmp { width: 100%; border-collapse: collapse; min-width: 760px; font-size:
 .metric { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 24px 26px; min-width: 0; }
 .metric h3 { font-size: 1rem; }
 .metric .sub { color: var(--fg-muted); font-size: .86rem; margin: 2px 0 18px; }
-.row { display: grid; grid-template-columns: 52px 1fr 92px; align-items: center; gap: 12px; margin-top: 10px; font-size: .88rem; }
+.row { display: grid; grid-template-columns: 72px 1fr 92px; align-items: center; gap: 12px; margin-top: 10px; font-size: .88rem; }
 .row .lbl { color: var(--fg-muted); }
 .row.z .lbl { color: var(--fg); font-weight: 600; }
 .track { height: 10px; background: var(--bg-alt); border-radius: 2px; overflow: hidden; }

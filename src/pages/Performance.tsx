@@ -38,10 +38,11 @@ export default function Performance() {
   usePageTitle("Performance");
   return (
     <>
-      <PageHead eyebrow="Performance" title="A web service in Zell, Go and .NET, losses included">
+      <PageHead eyebrow="Performance" title="A web service in Zell, Go, .NET and Rust, losses included">
         <p>
-          The scenarios of the TechEmpower Framework Benchmarks, written as an ordinary service with each language's
-          standard HTTP stack and PostgreSQL driver, run on one dedicated server. Where Zell is slower, it says so first.
+          The scenarios of the TechEmpower Framework Benchmarks, written as an ordinary service on each stack's usual
+          HTTP server and PostgreSQL driver (Rust twice: actix-web and axum), run on one dedicated server. Where Zell is
+          slower, it says so first.
         </p>
         <nav className="toc" aria-label="Sections">
           <a href="#behind">Where Zell is behind</a>
@@ -79,6 +80,7 @@ export default function Performance() {
             <li><strong>Load.</strong> {RUN.load}</li>
             {RUN.versions.map(v => <li key={v.rt}><strong>{v.rt}.</strong> {v.what}.</li>)}
             <li><strong>Database.</strong> The TechEmpower <code>hello_world</code> schema (10,000 rows of <code>world</code>, 12 fortunes). {RUN.pool}</li>
+            <li><strong>Caveat.</strong> {RUN.caveat}</li>
             <li>
               To reproduce: the three services and <code>run.sh</code> are in{" "}
               <a href={src("techempower")}>benchmarks/techempower</a>, with build steps in its README. Microbenchmarks of
@@ -98,7 +100,7 @@ function Throughput() {
     <section className="band" id="throughput">
       <div className="wrap">
         <SectionHead eyebrow={`TechEmpower scenarios · ${RUN.date}`} title="Requests per second">
-          Medians of three rounds, higher is better; p99 latency under each card, lower is better.
+          {RUN.rounds} Higher is better; p99 latency under each card, lower is better.
         </SectionHead>
         <div ref={ref} className={on ? "bench on" : "bench"}>
           {SCENARIOS.map(s => <ScenarioCard key={s.id} s={s} />)}

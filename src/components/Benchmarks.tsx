@@ -12,13 +12,13 @@ interface Metric {
 
 const METRICS: Metric[] = [
   { title: "JSON", sub: "Requests per second, TechEmpower /json · higher is better", higherIsBetter: true, unit: "",
-    rows: [["Zell", 634187], ["Go", 454004], [".NET", 533364]] },
-  { title: "Multiple queries", sub: "Requests per second, 20 PostgreSQL queries each · higher is better", higherIsBetter: true, unit: "",
-    rows: [["Zell", 12573], ["Go", 12001], [".NET", 11613]] },
+    rows: [["Zell", 635859], ["Go", 451573], [".NET", 536267], ["actix-web", 578854], ["axum", 626430]] },
   { title: "p99 latency, plaintext", sub: "Milliseconds at 256 connections", unit: " ms",
-    rows: [["Zell", 0.45], ["Go", 4.3], [".NET", 1.41]] },
-  { title: "Memory, plaintext and JSON", sub: "Peak resident memory of the service, MB", unit: " MB",
-    rows: [["Zell", 18], ["Go", 56], [".NET", 164]] },
+    rows: [["Zell", 0.44], ["Go", 4.26], [".NET", 1.39], ["actix-web", 0.45], ["axum", 0.71]] },
+  { title: "Fortunes", sub: "Requests per second: query, sort, HTML page · higher is better", higherIsBetter: true, unit: "",
+    rows: [["Zell", 178745], ["Go", 129111], [".NET", 190812], ["actix-web", 229501], ["axum", 222376]] },
+  { title: "Memory, whole run with PostgreSQL", sub: "Peak resident memory of the service, MB", unit: " MB",
+    rows: [["Zell", 43], ["Go", 57], [".NET", 195], ["actix-web", 21], ["axum", 26]] },
 ];
 
 /** Bars are scaled to the largest value in each metric. */
@@ -35,9 +35,9 @@ export default function Benchmarks() {
   return (
     <section className="band" id="performance">
       <div className="wrap">
-        <SectionHead eyebrow="Performance" title="Measured against Go and .NET">
-          The TechEmpower scenarios as an ordinary web service on each language's standard stack and PostgreSQL,
-          Zell 0.2.0, medians of three rounds on a dedicated 32-vCPU server. Lower is better unless marked.
+        <SectionHead eyebrow="Performance" title="Measured against Go, .NET and Rust">
+          The TechEmpower scenarios as an ordinary web service on each stack's usual HTTP server and PostgreSQL driver,
+          Zell 0.2.1, one short round on a dedicated 32-vCPU server. Lower is better unless marked.
         </SectionHead>
         <div className={on ? "bench on" : "bench"} ref={ref}>
           {METRICS.map(m => {
@@ -60,7 +60,7 @@ export default function Benchmarks() {
           })}
         </div>
         <p className="bench-note">
-          .NET is ahead on pipelined plaintext (2.5×) and cached queries (3.8×, Go 2.6×).{" "}
+          Rust is ahead with the database (fortunes +24–28%, memory 21–26 MB) and actix-web on pipelined plaintext (2.7×).{" "}
           <Link to="/performance">Every scenario, including where Zell is behind, with the machine and the method →</Link>
         </p>
       </div>
