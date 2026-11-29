@@ -86,7 +86,9 @@ The whole package:
 
 ## Moving to PostgreSQL
 
-Only the opening line changes: `postgres.Open("postgres://user:pass@localhost:5432/bank?sslmode=disable")`
+Only the opening line changes, plus an import: the driver is the package
+[`github.com/zell-lang/postgres`](https://github.com/zell-lang/postgres) (it left the standard library in
+0.2.2). `postgres.Open("postgres://user:pass@localhost:5432/bank?sslmode=disable")`
 returns a `*sql.DB!` with the same methods, and `Query<T>`, transactions and `ErrNoRows` work as above.
 The driver is written in Zell over `net` and `net.tls`, so there is no C library to install. Two details
 differ. PostgreSQL's placeholders are `$1`, `$2`, so write `:name` parameters if the same SQL should run on

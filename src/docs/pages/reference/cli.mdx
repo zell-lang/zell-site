@@ -371,7 +371,9 @@ zell tool pprof [args] <profile>
 
 ## data
 
-Database migrations for the `data` framework.
+Database migrations for the ORM, the package
+[`github.com/zell-lang/orm`](https://github.com/zell-lang/orm) (`import orm`; the project's manifest
+lists it and a dialect package, `sqlite` or `postgres`). The ORM left the standard library in 0.2.2.
 
 ```text
 zell data migration add <Name>
@@ -383,7 +385,7 @@ zell data list
 
 | Command | Effect |
 |---|---|
-| `migration add <Name>` | compare the model with `migrations/snapshot.json`; write `migrations/<timestamp>_<Name>.zl` and the new snapshot |
+| `migration add <Name>` | compare the model with `migrations/snapshot.json`; write `migrations/<timestamp>_<Name>.zl` and the new snapshot (in a package with a manifest: `src/migrations/`) |
 | `migration list` | list the migration files |
 | `update [target]` | apply pending migrations, or migrate up or down to `target` (`0` = none) |
 | `script` | print the SQL of all migrations |

@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-11-02T22:24:53.957Z",
+  "fetchedAt": "2026-11-29T16:56:51.912Z",
   "latest": {
-    "version": "0.2.1",
-    "tag": "v0.2.1",
-    "name": "Zell v0.2.1",
+    "version": "0.2.2",
+    "tag": "v0.2.2",
+    "name": "Zell v0.2.2",
     "prerelease": false,
-    "publishedAt": "2026-11-02T22:11:58Z",
-    "url": "https://github.com/zell-lang/zell/releases/tag/v0.2.1",
-    "sumsUrl": "https://github.com/zell-lang/zell/releases/download/v0.2.1/SHA256SUMS",
+    "publishedAt": "2026-11-29T16:35:27Z",
+    "url": "https://github.com/zell-lang/zell/releases/tag/v0.2.2",
+    "sumsUrl": "https://github.com/zell-lang/zell/releases/download/v0.2.2/SHA256SUMS",
     "hosts": [
       {
         "id": "linux-amd64",
@@ -15,10 +15,10 @@
         "arch": "x86-64",
         "files": [
           {
-            "name": "zell-0.2.1-linux-amd64.tar.xz",
-            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-0.2.1-linux-amd64.tar.xz",
-            "size": 41914132,
-            "sha256": "b8c69fda7ba0dea3f296f1e010cf9910892d41c188c655f8aa45af36d1fa01a0"
+            "name": "zell-0.2.2-linux-amd64.tar.xz",
+            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-0.2.2-linux-amd64.tar.xz",
+            "size": 41790708,
+            "sha256": "a805d5fa8409ddea2cbc9f9e9ea6c085ddd8ec25a80c06f4e16b10d91ca5b905"
           }
         ]
       },
@@ -28,10 +28,10 @@
         "arch": "arm64",
         "files": [
           {
-            "name": "zell-0.2.1-linux-arm64.tar.xz",
-            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-0.2.1-linux-arm64.tar.xz",
-            "size": 38008304,
-            "sha256": "006132b83d5134193832668534fe4dccbf4efa9b78828691cb86acfb369cb505"
+            "name": "zell-0.2.2-linux-arm64.tar.xz",
+            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-0.2.2-linux-arm64.tar.xz",
+            "size": 38551408,
+            "sha256": "701f73372a90f0e4217bd7a653f3c4048966a987c96e3f1ded80f933b4e7c257"
           }
         ]
       },
@@ -41,10 +41,10 @@
         "arch": "Apple silicon",
         "files": [
           {
-            "name": "zell-0.2.1-macos-arm64.tar.xz",
-            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-0.2.1-macos-arm64.tar.xz",
-            "size": 39147328,
-            "sha256": "695f43b5a057ca5a96145cfc4470a90759bef9441d6ff5e9f916148f33136572"
+            "name": "zell-0.2.2-macos-arm64.tar.xz",
+            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-0.2.2-macos-arm64.tar.xz",
+            "size": 37946972,
+            "sha256": "98ba91715ce80fe56ca50bb939d5c5dbe56f939dc3ce1da27d767f5411db6258"
           }
         ]
       },
@@ -54,16 +54,16 @@
         "arch": "x86-64",
         "files": [
           {
-            "name": "zell-0.2.1-windows-amd64.tar.xz",
-            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-0.2.1-windows-amd64.tar.xz",
-            "size": 45600132,
-            "sha256": "fc80f361d3b1fda2b0d49aec0fedddd5b037c5a9ba6c1d7430872206bf791ff6"
+            "name": "zell-0.2.2-windows-amd64.tar.xz",
+            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-0.2.2-windows-amd64.tar.xz",
+            "size": 44691680,
+            "sha256": "15d98f901d3ec5b7903665e23be8e5faf78d7d614d1ff93bcc277e2ef611f048"
           },
           {
-            "name": "zell-0.2.1-windows-amd64.tar.gz",
-            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-0.2.1-windows-amd64.tar.gz",
-            "size": 79280889,
-            "sha256": "c6855cecdbd289c3f049b31f4701682359d1a7e1ce0d187a1ec7118451f5464e"
+            "name": "zell-0.2.2-windows-amd64.tar.gz",
+            "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-0.2.2-windows-amd64.tar.gz",
+            "size": 77768289,
+            "sha256": "77e8480405d8b93bbfebd5e13d40c6871005b0448c76c4a14869eb949d04655a"
           }
         ]
       }
@@ -71,52 +71,52 @@
     "runtimes": [
       {
         "triple": "aarch64-apple-darwin",
-        "name": "zell-runtime-0.2.1-aarch64-apple-darwin.tar.gz",
-        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-runtime-0.2.1-aarch64-apple-darwin.tar.gz",
-        "size": 702945,
-        "sha256": "fb503539e82975d0b60a6ce905c3a00578983c52273ea848ffd92ce9914c0ebe"
+        "name": "zell-runtime-0.2.2-aarch64-apple-darwin.tar.gz",
+        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-runtime-0.2.2-aarch64-apple-darwin.tar.gz",
+        "size": 704244,
+        "sha256": "051a8a4e0830768223d90c14e2ee75151a080a099e70405825c94e47d15f2aa7"
       },
       {
         "triple": "aarch64-unknown-linux-gnu",
-        "name": "zell-runtime-0.2.1-aarch64-unknown-linux-gnu.tar.gz",
-        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-runtime-0.2.1-aarch64-unknown-linux-gnu.tar.gz",
-        "size": 956978,
-        "sha256": "b48af0139d0b67e15daaec3b44aeffce0f48c10fd27117a3aed0e3added77c31"
+        "name": "zell-runtime-0.2.2-aarch64-unknown-linux-gnu.tar.gz",
+        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-runtime-0.2.2-aarch64-unknown-linux-gnu.tar.gz",
+        "size": 941225,
+        "sha256": "8ce7428ac5834861ee01340dc270397425c94d4c70aa28a185945925162d347c"
       },
       {
         "triple": "aarch64-unknown-linux-musl",
-        "name": "zell-runtime-0.2.1-aarch64-unknown-linux-musl.tar.gz",
-        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-runtime-0.2.1-aarch64-unknown-linux-musl.tar.gz",
-        "size": 1411944,
-        "sha256": "d5b4112c57191e9623d829438c0fd04eb1062734eb20a4ed6c3c57f29c4aa8d5"
+        "name": "zell-runtime-0.2.2-aarch64-unknown-linux-musl.tar.gz",
+        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-runtime-0.2.2-aarch64-unknown-linux-musl.tar.gz",
+        "size": 1388210,
+        "sha256": "bf951d8d879ddb3e54ec237ea297123781c6a295a38c7b5af8a52aee59417645"
       },
       {
         "triple": "x86_64-apple-darwin",
-        "name": "zell-runtime-0.2.1-x86_64-apple-darwin.tar.gz",
-        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-runtime-0.2.1-x86_64-apple-darwin.tar.gz",
-        "size": 699644,
-        "sha256": "5b4cd7aa08b105246461d6fe9048c38f2d1879cc1b09ed20ff8fd19161025ef5"
+        "name": "zell-runtime-0.2.2-x86_64-apple-darwin.tar.gz",
+        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-runtime-0.2.2-x86_64-apple-darwin.tar.gz",
+        "size": 703143,
+        "sha256": "e1bc9a22b269bfd7f2e97557e846e5283ea693866d8d447d6d5e9fd923173708"
       },
       {
         "triple": "x86_64-pc-windows-gnu",
-        "name": "zell-runtime-0.2.1-x86_64-pc-windows-gnu.tar.gz",
-        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-runtime-0.2.1-x86_64-pc-windows-gnu.tar.gz",
-        "size": 2708493,
-        "sha256": "8cd55957f0cbe99f83b1bb4dc5b6e6519b296b4aae10f6ab4958b5e1de7d9cac"
+        "name": "zell-runtime-0.2.2-x86_64-pc-windows-gnu.tar.gz",
+        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-runtime-0.2.2-x86_64-pc-windows-gnu.tar.gz",
+        "size": 2726836,
+        "sha256": "05979de693f745a4d6eeea27cea3727ddd08c20fd43e69b120d7298fbac2a542"
       },
       {
         "triple": "x86_64-unknown-linux-gnu",
-        "name": "zell-runtime-0.2.1-x86_64-unknown-linux-gnu.tar.gz",
-        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-runtime-0.2.1-x86_64-unknown-linux-gnu.tar.gz",
-        "size": 962123,
-        "sha256": "223538f04ea5f84d3703ae5c55656b222bac2213201c306c22bd6f7f336c3f04"
+        "name": "zell-runtime-0.2.2-x86_64-unknown-linux-gnu.tar.gz",
+        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-runtime-0.2.2-x86_64-unknown-linux-gnu.tar.gz",
+        "size": 966194,
+        "sha256": "fd6101a3b6a6dd147066ecdd152d2b710dae2f402fe10d3869b8296ca9adb457"
       },
       {
         "triple": "x86_64-unknown-linux-musl",
-        "name": "zell-runtime-0.2.1-x86_64-unknown-linux-musl.tar.gz",
-        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.1/zell-runtime-0.2.1-x86_64-unknown-linux-musl.tar.gz",
-        "size": 1407497,
-        "sha256": "256c72cfb468410bd2da6f33d28c9fe0397cf7eb8357a2e4291f14c10287eb53"
+        "name": "zell-runtime-0.2.2-x86_64-unknown-linux-musl.tar.gz",
+        "url": "https://github.com/zell-lang/zell/releases/download/v0.2.2/zell-runtime-0.2.2-x86_64-unknown-linux-musl.tar.gz",
+        "size": 1412836,
+        "sha256": "cd39b1787896856d12c3def2487e076c6cd5b68a0507c735355550451426f273"
       }
     ]
   },

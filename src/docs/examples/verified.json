@@ -1,790 +1,790 @@
 {
   "concepts/error-traces/trace": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4f56fd10"
   },
   "errors/block": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "5437bb28"
   },
   "errors/handle": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "8f880ef4"
   },
   "errors/propagate": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4062ac52"
   },
   "errors/results": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d8ba7a6a"
   },
   "errors/trace": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "947d489d"
   },
   "errors/typed": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "907076a3"
   },
   "errors/wrap": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "3da12ee2"
   },
   "examples/channels/broadcast": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "431a75a1"
   },
   "examples/channels/buffered": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "a77344ea"
   },
   "examples/channels/fanin": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "692cd22f"
   },
   "examples/channels/next": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c120323c"
   },
   "examples/channels/pipeline": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c2404400"
   },
   "examples/channels/timeout": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7f95733b"
   },
   "examples/channels/workers": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6acaf363"
   },
   "examples/closures/capture": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "72eefbe5"
   },
   "examples/closures/defer": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "8c00ea4a"
   },
   "examples/closures/memoize": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "3a568e0d"
   },
   "examples/closures/methods": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4c0f9c37"
   },
   "examples/closures/pipeline": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "3282fb22"
   },
   "examples/closures/values": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6726b8cf"
   },
   "examples/closures/variadic": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "a4494305"
   },
   "examples/command-line/args": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ecf5a1ea"
   },
   "examples/command-line/env": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "492e63d2"
   },
   "examples/command-line/exitcode": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "f70883b4"
   },
   "examples/command-line/flags": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6377e50d"
   },
   "examples/command-line/stdin": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "846bc718"
   },
   "examples/command-line/subcommands": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7710ff41"
   },
   "examples/enums/iface": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "18fa1629"
   },
   "examples/enums/keys": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e53d0d70"
   },
   "examples/enums/result": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "83e8d742"
   },
   "examples/enums/shapes": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d496ea04"
   },
   "examples/enums/state": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "1af5e723"
   },
   "examples/enums/switch": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "8940148f"
   },
   "examples/enums/tokens": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "970fdad8"
   },
   "examples/errors/chain": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c8f2209c"
   },
   "examples/errors/cleanup": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4c23f8d1"
   },
   "examples/errors/collect": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "39788079"
   },
   "examples/errors/parse": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "2e2ba799"
   },
   "examples/errors/retry": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "104079cc"
   },
   "examples/errors/steps": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d7c3108a"
   },
   "examples/errors/validate": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d2bd286b"
   },
   "examples/files/dirs": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e46460d7"
   },
   "examples/files/handles": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e688fa30"
   },
   "examples/files/lines": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7c8ff4f6"
   },
   "examples/files/missing": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "359239a9"
   },
   "examples/files/paths": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c76ce67e"
   },
   "examples/files/readwrite": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "684dfe99"
   },
   "examples/files/walk": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6a232382"
   },
   "examples/generics/collections": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "22e416b0"
   },
   "examples/generics/constraint": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "264cfea6"
   },
   "examples/generics/functions": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "3ce2b158"
   },
   "examples/generics/helpers": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "521dcff5"
   },
   "examples/generics/option": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4116bb09"
   },
   "examples/generics/pair": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7d8a0127"
   },
   "examples/generics/stack": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "aaaba678"
   },
   "examples/http-client/errors": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7b91f41c"
   },
   "examples/http-client/get": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6a4e6ca6"
   },
   "examples/http-client/json": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "455b15d3"
   },
   "examples/http-client/methods": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c816c17c"
   },
   "examples/http-client/request": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d4f6218d"
   },
   "examples/http-client/timeout": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "cfb0b4df"
   },
   "examples/http-server/errors": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b85e10aa"
   },
   "examples/http-server/forms": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b9bd2f84"
   },
   "examples/http-server/hello": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "43f57894"
   },
   "examples/http-server/json": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "5fe3cf94"
   },
   "examples/http-server/middleware": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "36f18ab8"
   },
   "examples/http-server/params": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "64361071"
   },
   "examples/http-server/recorder": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "a3545129"
   },
   "examples/interfaces/any": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "97b02718"
   },
   "examples/interfaces/capability": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "5f94e20c"
   },
   "examples/interfaces/defaults": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ba776a7b"
   },
   "examples/interfaces/parameter": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ec64771a"
   },
   "examples/interfaces/registry": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "de60cd32"
   },
   "examples/interfaces/shapes": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "31739615"
   },
   "examples/json/attributes": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7d60cd28"
   },
   "examples/json/dynamic": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "2d0ec7d2"
   },
   "examples/json/enums": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "65f9df64"
   },
   "examples/json/errors": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7755e2ea"
   },
   "examples/json/format": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "1c3a32fa"
   },
   "examples/json/nested": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e2ba6eb6"
   },
   "examples/json/parse": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "97f8f5cb"
   },
   "examples/maps/basics": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c02db73f"
   },
   "examples/maps/count": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "9259e3c7"
   },
   "examples/maps/group": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b0cebfcc"
   },
   "examples/maps/lookup": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "2eb0a97b"
   },
   "examples/maps/sets": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7d925597"
   },
   "examples/maps/sorted": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "fa4a1e21"
   },
   "examples/maps/structs": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c65fd29d"
   },
   "examples/slices/basics": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "08d3faf3"
   },
   "examples/slices/edit": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b99b3e49"
   },
   "examples/slices/grid": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "096b41a2"
   },
   "examples/slices/search": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "980b16b6"
   },
   "examples/slices/sorting": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ce63a350"
   },
   "examples/slices/subslices": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4578ee68"
   },
   "examples/slices/transform": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6331c17e"
   },
   "examples/strings/basics": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6fbc4006"
   },
   "examples/strings/builder": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ab974353"
   },
   "examples/strings/convert": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "0acc3842"
   },
   "examples/strings/format": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d3ef76b6"
   },
   "examples/strings/runes": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "72fd0f93"
   },
   "examples/strings/search": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c79b916d"
   },
   "examples/strings/split": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "1031e99a"
   },
   "examples/structs/builder": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "fea788d2"
   },
   "examples/structs/constructor": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "705a444a"
   },
   "examples/structs/embedding": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "598b3e13"
   },
   "examples/structs/linked": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e2733bd7"
   },
   "examples/structs/ordering": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6159f65d"
   },
   "examples/structs/printing": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "32430e19"
   },
   "examples/structs/stack": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "493a14de"
   },
   "examples/tasks/context": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "1cf2bac3"
   },
   "examples/tasks/deadline": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4f036942"
   },
   "examples/tasks/fanout": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "26883f58"
   },
   "examples/tasks/limit": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4d79e81e"
   },
   "examples/tasks/parallel": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b68b153b"
   },
   "examples/tasks/retry": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "f821b6b1"
   },
   "examples/tasks/waitgroup": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e47f14c4"
   },
   "examples/time/arithmetic": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "a97ef8e4"
   },
   "examples/time/dates": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d15710de"
   },
   "examples/time/durations": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "990b0982"
   },
   "examples/time/formatting": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "225d841f"
   },
   "examples/time/measure": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "1715f4ad"
   },
   "examples/time/parsing": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ae21b0df"
   },
   "examples/time/ticker": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6538991e"
   },
   "examples/time/zones": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "21134738"
   },
   "guides/cli-tool": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e483f934"
   },
   "guides/cross-compile/paths": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c36d2cec"
   },
   "guides/debugging/orders": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "73bbc3b1"
   },
   "guides/debugging/panic-task": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7c0af973"
   },
   "guides/debugging/profile": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "5481c761"
   },
   "guides/http-service/app": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c4ae9dab"
   },
   "guides/http-service/routes": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e9bcacdc"
   },
   "guides/json/bad-input": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6f82b1b0"
   },
   "guides/json/envelope": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b313af52"
   },
   "guides/json/model": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "76e3b5bb"
   },
   "guides/json/report": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "88652920"
   },
   "guides/sql/bank": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "fd8db871"
   },
   "hello/first": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "84b37bbf"
   },
   "hello/project": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "9033ee30"
   },
   "learn/async/all-any": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "df363a06"
   },
   "learn/async/all-errors": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b9f3719c"
   },
   "learn/async/cancel": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "8c994be5"
   },
   "learn/async/channels": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "23776b84"
   },
   "learn/async/mutex": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c6bfed23"
   },
   "learn/async/tasks": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "49ee6c83"
   },
   "learn/async/timeout": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "00fc2a8f"
   },
   "learn/basics/closures": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "246de3c8"
   },
   "learn/basics/functions": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4173b163"
   },
   "learn/basics/types": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "560ae2ee"
   },
   "learn/basics/variables": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "39e64077"
   },
   "learn/basics/variadic": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6c2d7a00"
   },
   "learn/collections/maps": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "9f10a6de"
   },
   "learn/collections/slices": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "f75d418c"
   },
   "learn/collections/slicing": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c0b740e4"
   },
   "learn/collections/strings": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "67d3dcaf"
   },
   "learn/collections/text": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ad307142"
   },
   "learn/control-flow/defer": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "2102ca40"
   },
   "learn/control-flow/if": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "1047238d"
   },
   "learn/control-flow/labels": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b7d211c5"
   },
   "learn/control-flow/loops": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "357e0050"
   },
   "learn/control-flow/switch": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "998b09ad"
   },
   "learn/enums/data": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "20d9ebf0"
   },
   "learn/enums/methods": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "b122e2ec"
   },
   "learn/enums/plain": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d8dc5786"
   },
   "learn/generics/constraints": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "d468436c"
   },
   "learn/generics/enums": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "e2122744"
   },
   "learn/generics/functions": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4fe020ef"
   },
   "learn/generics/types": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ab03e5eb"
   },
   "learn/interfaces/defaults": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "9afba51c"
   },
   "learn/interfaces/implicit": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "260389ac"
   },
   "learn/interfaces/sealed": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "5af23ecd"
   },
   "learn/interfaces/switch": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "c203ac8d"
   },
   "learn/interfaces/values": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "66ed709c"
   },
   "learn/memory/cycles": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "19ac6b87"
   },
   "learn/memory/defer": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "1e86d800"
   },
   "learn/memory/defer-await": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "a9120710"
   },
   "learn/memory/drop": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "04d75930"
   },
   "learn/memory/ownership": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "904b74d7"
   },
   "learn/memory/weak": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "0eb814b2"
   },
   "learn/packages/project": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "925c9927"
   },
   "learn/packages/workspace": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "6fd8ab53"
   },
   "learn/reflection/attributes": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ff0ddd0f"
   },
   "learn/reflection/dispatch": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "22e01724"
   },
   "learn/reflection/json": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "98b18064"
   },
   "learn/reflection/registry": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "66f70649"
   },
   "learn/reflection/table": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "a92235a4"
   },
   "learn/reflection/validate": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "7f9e1739"
   },
   "learn/structs/declare": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "604f088d"
   },
   "learn/structs/embedding": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "4729259b"
   },
   "learn/structs/iterate": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "a0de26df"
   },
   "learn/structs/methods": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "bb4882ac"
   },
   "learn/structs/printing": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "cef06e20"
   },
   "learn/structs/values": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "905c5095"
   },
   "learn/testing/async": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "ed1506c9"
   },
   "learn/testing/basics": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "3d6c8b1c"
   },
   "learn/testing/bench": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "69ebe564"
   },
   "learn/testing/examples": {
-    "zell": "0.1.5",
+    "zell": "0.2.2",
     "hash": "3fefeceb"
   }
 }
