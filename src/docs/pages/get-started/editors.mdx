@@ -3,30 +3,33 @@ Zell ships one language server, `zell-lsp`, and every editor talks to it. It sit
 on the server side:
 
 ```sh
-zell-lsp --version        # zell-lsp 0.1.5
+zell-lsp --version        # zell-lsp <version>
 ```
 
-This page sets up VS Code, the JetBrains IDEs, Neovim and Helix, then lists what the server does and how
-to debug from the editor.
+This page sets up VS Code and the JetBrains IDEs, then Neovim and Helix, and lists what the server does
+and how to debug from the editor.
 
 ## VS Code
 
 The extension adds syntax highlighting, starts `zell-lsp`, and contributes run and debug commands. It is
-not on the Marketplace yet. Its sources come with the toolchain in `tools/vscode`, and you build the
-`.vsix` package from them once (Node.js 18 or newer):
+not on the Marketplace yet. Its sources come with the toolchain in `tools/vscode`, next to `bin/` and
+`std/` (the installers unpack everything into `~/.zell`; on Windows that is `%USERPROFILE%\.zell`). Build
+the `.vsix` package from them once, with Node.js 18 or newer:
 
 ```sh
-cd ~/.zell/toolchain/zell-0.1.5-<host>/tools/vscode
+cd ~/.zell/tools/vscode
 npm install
 npx @vscode/vsce package
 code --install-extension zell-*.vsix
 ```
 
-On Windows the toolchain lives in `%USERPROFILE%\.zell\toolchain`. Open a folder with `.zl` files and the
-server starts; its log is under **Output → Zell**, and the status bar shows whether analysis is running.
+The same package can be built from a source checkout of the language repository in `editors/vscode`
+(`npm ci && npm run package`). Open a folder with `.zl` files and the server starts; its log is under
+**Output → Zell**, and the status bar shows whether analysis is running.
 
 The extension looks for the server in this order: the `zell.serverPath` setting, `zell-lsp` on `PATH`,
-`zell-lsp` next to the `zell` found on `PATH`, and finally `zell lsp`. Settings you are likely to touch:
+`zell-lsp` next to the `zell` found on `PATH`, and finally `zell lsp`. When none is found it offers to open
+the setting. Settings you are likely to touch:
 
 | Setting | Default | Meaning |
 |---|---|---|
@@ -41,16 +44,29 @@ settings.
 
 ## IntelliJ IDEA and GoLand
 
-The plugin lives in [zell-lang/zell-idea-plugin](https://github.com/zell-lang/zell-idea-plugin). Download
-the zip from its releases page and install it with **Settings → Plugins → ⚙ → Install Plugin from Disk**.
-It finds the toolchain on `PATH` or in `ZELL_HOME`, or you set it in **Settings → Languages → Zell**.
+The plugin lives in [zell-lang/zell-idea-plugin](https://github.com/zell-lang/zell-idea-plugin). Every
+build of its `main` branch is published as a pre-release on the
+[releases page](https://github.com/zell-lang/zell-idea-plugin/releases); versions are `YYYY.M.N` (the year
+and month of the build plus the CI run number), so they differ from the toolchain's `0.2.x`. Download
+`zell-idea-plugin-<version>.zip` and install it with **Settings → Plugins → ⚙ → Install Plugin from
+Disk** — pick the zip, do not unpack it.
 
-The plugin parses Zell itself for highlighting, the structure view and folding, and hosts `zell-lsp` for
-diagnostics, navigation, completion, rename and formatting.
+The plugin parses Zell itself for highlighting, the structure view, folding, comments, brace matching and
+breadcrumbs, and reformats through `zell fmt`. Semantics come from `zell-lsp`, hosted through the IDE's
+own LSP client: diagnostics and quick fixes, go to definition and references, hover and quick
+documentation, completion, rename, formatting, semantic highlighting, inlay hints and code lenses. On top
+of that it adds **Zell** run configurations (`run`, `build`, `test`), gutter run markers on `main` and
+`@test` functions, a test tree, clickable `file.zl:LINE` links in any console, a debugger over Zell's own
+debug agent, live templates, file templates and a new-project wizard.
+
+The toolchain is found on `PATH` or in `ZELL_HOME`; an empty setting falls back to `$ZELL_HOME/bin` and
+`~/.zell/bin`. To point at another one, set it in **Settings → Languages & Frameworks → Zell** (`zell`,
+`zell-lsp`, `ZELL_HOME`); changing these restarts the language server.
 
 <Callout type="warning">
 JetBrains exposes its LSP API only in the commercial IDEs (IntelliJ IDEA Ultimate, GoLand and the
-others). In IntelliJ IDEA Community the plugin cannot start the server.
+others). In IntelliJ IDEA Community the plugin loads with the parsing features only and cannot start the
+server.
 </Callout>
 
 ## Neovim
@@ -100,14 +116,17 @@ run `zell-lsp` over stdio for files with the `zl` extension.
 It implements LSP 3.17; the highlights:
 
 - **Diagnostics** as you type, also in half-written code, with quick fixes: add `?` or `try` to an
-  unhandled `T!`, rename an unused variable to `_`, add or remove an import.
+  unhandled `T!`, rename an unused variable to `_`, add or remove an import. The whole project is analysed
+  when the server starts, and in VS Code the problems of files you have not opened yet are reported too.
 - **Navigation**: go to definition (including into the standard library sources), implementation and
   type definition, find references, call and type hierarchies, workspace symbols.
 - **Completion** of members after `.` from the receiver's type, names in scope, keywords, and names from
   namespaces you have not imported yet, with the `import` added for you. Hover shows the signature and the
   doc comment; signature help follows the arguments.
 - **Rename** across files. It refuses a new name that would clash with or shadow another declaration, and
-  names the conflict. Renaming or moving a file updates its `namespace` line and the imports.
+  names the conflict. Renaming or moving a file updates its `namespace` line and the imports. A method is
+  renamed together with the interface it implements and every implementation of it, so the program keeps
+  compiling.
 - **Refactorings**: extract variable or function, inline a variable or a function, change signature
   (add, remove or reorder parameters across the workspace and an interface's implementations), fill
   struct fields, implement an interface, organize imports, and switch between `?` and `try … catch`.

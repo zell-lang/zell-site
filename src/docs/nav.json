@@ -20,7 +20,7 @@
         {
           "slug": "editors",
           "title": "Set up an editor",
-          "status": "draft",
+          "status": "ready",
           "summary": "The language server in VS Code, IntelliJ, Neovim and Helix: completion, refactorings, debugging."
         }
       ]
